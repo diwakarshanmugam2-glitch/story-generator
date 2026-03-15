@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Story & Image Generator | Creative AI</title>
+    <!-- Relative paths for GitHub Pages -->
+    <link rel="stylesheet" href="static/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="rain-container"></div>
+    <div class="disco-container"></div>
+    <div class="background-canvas">
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-sparkles"></i></div>
+                <h1>Muse<span>AI</span></h1>
+            </div>
+            <p class="subtitle">Elevate your imagination with high-fidelity narratives and visual blueprints.</p>
+        </header>
+
+        <main>
+            <section class="reveal-up active">
+                <div class="glass-card main-input-card" id="inputCard">
+                    <div class="input-group">
+                        <textarea id="userPrompt" placeholder="What world shall we create today?"></textarea>
+                    </div>
+                    <div class="generate-btn-wrapper">
+                        <button id="generateBtn" class="modern-btn">
+                            <span class="btn-text">Illuminate</span>
+                            <div class="loader-quantum" style="display: none;">
+                                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="suggestions">
+                        <span class="premium-chip">Neon Rain 2099</span>
+                        <span class="premium-chip">The Clockwork King</span>
+                        <span class="premium-chip">Astral Greenhouse</span>
+                    </div>
+                </div>
+                <p style="text-align: center; color: var(--accent-secondary); margin-top: 1rem; font-size: 0.8rem; opacity: 0.7;">
+                    <i class="fas fa-info-circle"></i> Static Preview Mode: Local Python server required for generation.
+                </p>
+            </section>
+
+            <section id="resultsSection" class="results-container" style="display: none;">
+                <!-- Result placeholders remain same -->
+                <div class="glass-card result-card story-card reveal-up">
+                    <div class="card-label"><i class="fas fa-feather-pointed"></i> <span>The Narrative</span></div>
+                    <div class="story-content" id="storyOutput"></div>
+                    <div class="card-footer">
+                        <button class="copy-btn" onclick="copyText('storyOutput')"><i class="fas fa-copy"></i> Copy Narrative</button>
+                    </div>
+                </div>
+                <div class="glass-card result-card prompt-card reveal-up">
+                    <div class="card-label"><i class="fas fa-camera-retro"></i> <span>Visual Blueprint</span></div>
+                    <div class="prompt-content" id="promptOutput"></div>
+                    <div class="card-footer">
+                        <button class="copy-btn" onclick="copyText('promptOutput')"><i class="fas fa-terminal"></i> Copy Prompt</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 MuseAI. High-Level Creative Engine.</p>
+        </footer>
+    </div>
+
+    <!-- Relative path for script -->
+    <script src="static/script.js"></script>
+</body>
+</html>
